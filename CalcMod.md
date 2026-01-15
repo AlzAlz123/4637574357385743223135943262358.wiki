@@ -1,7 +1,3 @@
-![CalcMod Logo](https://i.ibb.co/gWjwWXv/calcmodsmall.png)  [![GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/github_vector.svg)](https://github.com/js802025/calcmod)  [![Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/modrinth_vector.svg)](https://modrinth.com/mod/calcmod)
-[![CurseForge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/curseforge_vector.svg)
-](https://www.curseforge.com/minecraft/mc-mods/calcmod)
-
 <big><center>CalcMod ile hesaplama gücünü Minecraft sohbetine taşı! Basit hesaplamalardan oynanışı optimize etmeye yönelik gelişmiş araçlara kadar pek çok özelliğin keyfini çıkar.</center></big>
 
 <br>   
