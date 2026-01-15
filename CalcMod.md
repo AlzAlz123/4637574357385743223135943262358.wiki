@@ -1,30 +1,4 @@
-<big><center>CalcMod ile hesaplama gücünü Minecraft sohbetine taşı! Basit hesaplamalardan oynanışı optimize etmeye yönelik gelişmiş araçlara kadar pek çok özelliğin keyfini çıkar.</center></big>
-
-<br>   
-
-|/calc 3+(28/8)^2|
-|:-:|
-|<img src="https://i.postimg.cc/MK3j46wm/basic.png" alt="Temel hesaplama yanıtı" width="75%" />|
-
-|/calc craft piston 3 sb|
-|:-:|
-|<img src="https://i.postimg.cc/pTsPVJdv/Calc-Craft.png" alt="Craft komutu yanıtı" width="75%" />|
-
-|/calc nether ~ ~ ~|
-|:-:|
-|<img src="https://i.postimg.cc/N0kwjk0M/Calc-Nether.png" alt="Nether komutu yanıtı" width="75%" />|
-
-<br>
-<i>Panoya kopyalamak için <font color=#55ff55>herhangi bir</font> yeşil metne tıkla!</i>
-
-# 🔄 Uyumluluk
-CalcMod; [Fabric](https://fabricmc.net), [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/), [Quilt](https://quiltmc.org/en) ve [Paper](https://papermc.io/) mod yükleyicilerini destekler ve Minecraft 1.12 sürümüne kadar uyumludur.
-
-CalcMod **hem istemciye hem de sunucuya** kurulabilir ve ayrıca **sunucuda mod yüklü olmasını gerektirmeden** istemcilerde de çalışır (ve tersi de geçerlidir).
-
-# ✅ Özellikler
-
-[Birkaç örneği galeride](https://modrinth.com/mod/calcmod/gallery) görebilirsin.
+### /calc komuduyla yapabileceğin bir sürü şey var ve aşağıda yapabileceklerini öğrenebilirsin!
 
 <details>
 <summary>🔢 Basit Hesap Makinesi</summary>
@@ -126,7 +100,7 @@ veya belirli sayıda altın külçesiyle elde edilecek ortalama eşya miktarın�
 </details>
 
 <details>
-<summary>🧭 Mesafe Hesaplayıcı <font color=tomato>(Yeni!)</font></summary>
+<summary>🧭 Mesafe Hesaplayıcı</summary>
 
 İki blok konumu verildiğinde aralarındaki mesafeyi hesaplar.  
 Tek konum girilirse oyuncunun konumu kullanılır.  
