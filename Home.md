@@ -1,4 +1,4 @@
-### /calc komuduyla yapabileceğin bir sürü şey var ve aşağıda yapabileceklerini öğrenebilirsin!
+### 📜 Normal hesaplama:
 
 <details>
 <summary>🔢 Basit Hesap Makinesi</summary>
@@ -26,7 +26,7 @@ Bazı kullanışlı değişkenlere sahip sezgisel bir hesap makinesi. Değişken
 > CalcMod, [bu tabloda](https://docs.google.com/spreadsheets/d/1L3jCFO6ZiUymXbRJKOJIWGpcOQjfvU3TpCcFPeUJDNA/edit?usp=sharing) listelenen daha gelişmiş fonksiyonlar ve değişkenler de içerir.
 </details>
 
-> Kullanım: ```/calc <ifade>```
+> Kullanım: ```/calc <işlem>```
 
 </details>
 
@@ -111,3 +111,42 @@ Tek konum girilirse oyuncunun konumu kullanılır.
 > Kullanım: ```/calc dist 3d <x1> <y1> <z1>```  
 > Kullanım: ```/calc dist 3d <x1> <y1> <z1> <x2> <y2> <z2>```
 </details>
+
+### ➡️ Dönüştürücüler:
+
+<details>
+<summary>🧰 Shulker Kutuları ↔ Eşyalar</summary>
+
+Tam dolu shulker kutularının bir miktarı *(ifadeler kullanılabilir)* verildiğinde, içerdikleri eşya sayısını döndürür veya tam tersini yapar.
+
+> Kullanım: ```/calc itemtosb <numberOfItems>```  
+> Kullanım: ```/calc sbtoitem <numberOfSbs>```
+</details>
+
+<details>
+<summary>📚 Eşyalar ↔ Stack’ler:</summary>
+
+Stack miktarı *(ifadeler kullanılabilir)* verildiğinde, bu stack’lerdeki eşya sayısını döndürür veya tam tersini yapar.
+
+> Kullanım: ```/calc itemtostack <numberOfItems>```  
+> Kullanım: ```/calc stacktoitem <numberOfStacks>```
+</details>
+
+<details>
+<summary>⏱️ Saniye → Hopper Saati Eşyaları</summary>
+
+Saniye cinsinden bir süre *(ifadeler kullanılabilir)* verildiğinde, bu süreyi elde etmek için bir hopper saatine konulması gereken eşya sayısını döndürür.  
+*[hoppertimer.net](https://hoppertimer.net/) sitesindeki formül ve hopper saati kullanılır.*
+
+![Hopper clock](https://i.postimg.cc/pVg9W6Gw/final.png)
+> Kullanım: ```/calc secondstohopperclock <seconds>```
+</details>
+
+<details>
+<summary>🔁 Saniye → Repeater Gecikmesi</summary>
+
+Saniye cinsinden bir süre *(ifadeler kullanılabilir)* verildiğinde, bu süreyi elde etmek için gereken repeater sayısını ve gecikmelerini döndürür.
+
+> Kullanım: ```/calc secondstorepeater <seconds>```
+</details>  
+
